@@ -1,0 +1,11 @@
+{
+  "name": "내 주식 노트",
+  "short_name": "주식 노트",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f3f6",
+  "theme_color": "#5c1c3f",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
